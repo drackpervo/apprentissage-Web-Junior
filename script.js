@@ -15,5 +15,5 @@ max.addEventListener('click', () => {
     number.textContent = Number(number.textContent) + 1
 })
 
-const pervez = 1 + 2
-console.log(pervez)
+const pervez = 1 + 2 + 3
+{{console.log(pervez)}}
